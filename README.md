@@ -48,6 +48,7 @@ To control the status of the given lamp by using two-way switches.
 ### Circuit diagram
 
 *[ Insert the direct connection circuit diagram here ]*
+
 <img width="400" height="300" alt="Screenshot 2026-12-02 161514" src="https://github.com/user-attachments/assets/042e6b47-64f3-49fd-a717-13ed6050b5cd" />
 
 **Figure 1:** Staircase wiring – direct connection
@@ -68,6 +69,7 @@ To control the status of the given lamp by using two-way switches.
 ### Circuit diagram
 
 *[ Insert the cross connection circuit diagram here ]*
+
 <img width="400" height="300" alt="Screenshot 2026-12-02 161350" src="https://github.com/user-attachments/assets/201293c8-c4b8-471e-9800-b8823bc0c21d" />
 
 **Figure 2:** Staircase wiring – cross connection
